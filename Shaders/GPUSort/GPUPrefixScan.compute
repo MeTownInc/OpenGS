@@ -1,0 +1,13 @@
+﻿// GPU Prefix Scan from GPUBufferOperators by abecombe
+// Origin: https://github.com/abecombe/GPUBufferOperators-for-Unity
+// SPDX-License-Identifier: Apache-2.0
+// Modified by MeTown Inc. (2026): vendored into the OpenGS package and adapted.
+// See Third Party Notices.md for the full license text.
+
+#pragma kernel PrefixScan
+#pragma kernel AddGroupSum
+
+#pragma multi_compile _ NUM_GROUP_THREADS_128 NUM_GROUP_THREADS_256 NUM_GROUP_THREADS_512
+#pragma multi_compile _ DATA_TYPE_UINT DATA_TYPE_INT DATA_TYPE_FLOAT
+
+#include "./GPUPrefixScan.hlsl"

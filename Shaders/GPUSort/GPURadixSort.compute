@@ -1,0 +1,17 @@
+﻿// GPU Radix Sort from GPUBufferOperators by abecombe
+// Origin: https://github.com/abecombe/GPUBufferOperators-for-Unity
+// SPDX-License-Identifier: Apache-2.0
+// Modified by MeTown Inc. (2026): vendored into the OpenGS package and adapted.
+// See Third Party Notices.md for the full license text.
+
+#pragma kernel ComputeDispatchSize
+#pragma kernel RadixSortLocal
+#pragma kernel GlobalShuffle
+
+#pragma use_dxc
+#pragma multi_compile _ USE_INDIRECT_DISPATCH
+
+#define DATA_TYPE uint2  // input data struct
+#define GET_KEY(s) s.x   // how to get the key-values used for sorting
+
+#include "./GPURadixSort.hlsl"

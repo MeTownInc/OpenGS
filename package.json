@@ -1,0 +1,20 @@
+{
+  "author": "EVOVA",
+  "dependencies": {
+    "com.unity.burst": "1.8.8",
+    "com.unity.collections": "2.1.4",
+    "com.unity.mathematics": "1.2.6"
+  },
+  "description": "3D Gaussian Splatting rendering and tools",
+  "displayName": "OpenGS",
+  "keywords": [
+    "unity",
+    "Gaussian Splatting"
+  ],
+  "license": "MIT",
+  "name": "ai.evova.opengs",
+  "repository": "github:MeTownInc/OpenGS",
+  "unity": "6000.0",
+  "unityRelease": "68f1",
+  "version": "0.1.0"
+}
