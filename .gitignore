@@ -175,3 +175,9 @@ CodeCoverage/
 TestResult.xml
 nunit-*.xml
 
+# metadata files
+/LICENSE.meta
+/README.md.meta
+/Video.meta
+/Video/*.meta
+
